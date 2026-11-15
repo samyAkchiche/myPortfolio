@@ -14,6 +14,10 @@ import IllustratorLogo from "../../assets/skillsLogos/IllustratorLogo.svg";
 import PhotoshopLogo from "../../assets/skillsLogos/PhotoshopLogo.svg";
 import PostmanLogo from "../../assets/skillsLogos/PostmanLogo.svg";
 import CssLogo from "../../assets/skillsLogos/CssLogo.svg";
+import NodeJsLogo from "../../assets/skillsLogos/NodeJsLogo.svg";
+import ExpressJsLogo from "../../assets/skillsLogos/ExpressJsLogo.svg";
+import MySqlLogo from "../../assets/skillsLogos/MySqlLogo.svg";
+import PhpMyAdminLogo from "../../assets/skillsLogos/PhpMyAdminLogo.svg";
 import Reveal from "@/components/ui/Reveal";
 
 const skillGroups = [
@@ -31,6 +35,15 @@ const skillGroups = [
 		],
 	},
 	{
+		title: "Back-end",
+		items: [
+			{ img: NodeJsLogo, name: "Node.js" },
+			{ img: ExpressJsLogo, name: "Express.js" },
+			{ img: MySqlLogo, name: "MySQL" },
+			{ img: PythonLogo, name: "Python" },
+		],
+	},
+	{
 		title: "Tools & workflow",
 		items: [
 			{ img: GitLogo, name: "Git" },
@@ -38,7 +51,7 @@ const skillGroups = [
 			{ img: FigmaLogo, name: "Figma" },
 			{ img: JestLogo, name: "Jest" },
 			{ img: PostmanLogo, name: "Postman" },
-			{ img: PythonLogo, name: "Python" },
+			{ img: PhpMyAdminLogo, name: "phpMyAdmin" },
 			{ img: IllustratorLogo, name: "Illustrator" },
 			{ img: PhotoshopLogo, name: "Photoshop" },
 		],
@@ -53,7 +66,7 @@ export default function About() {
 					About Me
 				</h1>
 				<p>
-					I'm a Front-End Developer based in
+					I'm a Full-Stack Developer based in
 					<span className="text-custom-secondary-text">
 						{" "}
 						Paris, France
@@ -63,23 +76,43 @@ export default function About() {
 						{" "}
 						4 years of experience{" "}
 					</span>
-					creating responsive and user-friendly web applications. I
-					specialize in
+					designing and building responsive, user-friendly web
+					applications from interface to server. I work with
 					<span className="text-custom-secondary-text">
 						{" "}
-						JavaScript, TypeScript, React
+						JavaScript, TypeScript, React {""}
 					</span>
-					, and modern UI frameworks, with a strong focus on
+					on
 					<span className="text-custom-secondary-text">
 						{" "}
-						API integration
+						Front-End
+					</span>
+					, and
+					<span className="text-custom-secondary-text">
+						{" "}
+						Node.js
 					</span>{" "}
-					and
-					<span className="text-custom-secondary-text"> UX</span>. I'm
-					passionate about building intuitive interfaces and always
-					eager to learn new technologies. I'm currently pursuing a
-					Master's degree in Digital Creation & Experience (CEN) at
-					Université Paris 8. I speak{" "}
+					with
+					<span className="text-custom-secondary-text">
+						{" "}
+						Express.js
+					</span>{" "}
+					on the back end, building and integrating
+					<span className="text-custom-secondary-text">
+						{" "}
+						REST APIs {""}
+					</span>
+					backed by
+					<span className="text-custom-secondary-text"> MySQL</span>.
+					I care about clean architecture and intuitive UX, and I’m
+					always eager to learn new technologies. I’m currently
+					pursuing a
+					<span className="text-custom-secondary-text">
+						{" "}
+						Master's degree {""}
+					</span>
+					in Digital Creation & Experience (CEN) at Université Paris
+					8. I speak{" "}
 					<span className="text-custom-secondary-text">
 						English, French, Arabic, Kabyle,
 					</span>{" "}

@@ -68,7 +68,7 @@ const cards: CardInfo[] = [
 		cardImageAlt: "One Piece Quiz's website screenshot ",
 		cardTech: ["HTML", "CSS", "Javascript", "Firebase", "JSON"],
 		cardDescription:
-			"Welcome to SamyQuiz-OnePiece — a fun and engaging trivia game built for fans of the One Piece anime and manga series! This app challenges players with a series of multiple-choice questions that test their knowledge of the One Piece world — from characters and story arcs to epic battles and hidden lore.",
+			"Welcome to SamyQuiz-OnePiece, a fun and engaging trivia game built for fans of the One Piece anime and manga series! This app challenges players with a series of multiple-choice questions that test their knowledge of the One Piece world, from characters and story arcs to epic battles and hidden lore.",
 		cardLiveLink: "https://onepiece-quiz-2022.web.app/",
 		cardGithubLink: "https://github.com/samyAkchiche/SamyQuiz-OnePiece",
 		cardHoverVid: onePieceQuizVid,

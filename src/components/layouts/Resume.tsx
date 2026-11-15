@@ -60,6 +60,26 @@ const experiences: Experience[] = [
 		],
 	},
 	{
+		role: "Waiter",
+		company: "Tizi Lunch",
+		type: "Part-time",
+		period: "Sep 2024 – Dec 2024",
+		location: "Tizi ouzou, Algeria · On-site",
+		tags: [
+			"Customer service",
+			"Food hygiene",
+			"Inventory management",
+			"Multitasking",
+		],
+		points: [
+			"Opened and closed the restaurant, including cash countings",
+			"Restocked supplies and checked product quality and expiry dates",
+			"Handled customer complaints calmly and worked across several stations",
+			"Kept workstations, dining areas and equipment clean and hygienic",
+			"Prepared orders quickly, following recipes and hygiene rules",
+		],
+	},
+	{
 		role: "Gym Trainer",
 		company: "Nani Gym",
 		type: "Part-time",
@@ -93,12 +113,13 @@ const education: Education[] = [
 		degree: "Master's - Création et Expérience Numérique (CEN)",
 		period: "From Sep 2026",
 		tags: [
-			"Digital Creation",
+			"Data Analysis",
 			"User Experience",
-			"Front-End Development",
+			"Full-Stack Development",
 			"Web Design",
+			"Project Management",
 		],
-		note: "Work-study programme (around 3 weeks at the company / 1 week at school).",
+		note: "Looking for Work-study programme (around 3 weeks at the company / 1 week at school).",
 	},
 	{
 		school: "Université Paris Nanterre",

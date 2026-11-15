@@ -30,7 +30,8 @@ export default function Hero() {
 						<span className="text-gradient">Samy Akchiche</span>
 					</h1>
 					<p className="text-xl text-custom-secondary-text max-md:text-base">
-						Front-End Developer · React · TypeScript · UX/UI
+						Full-Stack Developer · React · TypeScript · Express ·
+						UX/UI
 					</p>
 					<div className="flex flex-wrap gap-3 text-sm max-md:justify-center">
 						<a href="#projects" className="btn-primary">
