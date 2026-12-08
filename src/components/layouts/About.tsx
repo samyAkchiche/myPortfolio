@@ -18,6 +18,7 @@ import NodeJsLogo from "../../assets/skillsLogos/NodeJsLogo.svg";
 import ExpressJsLogo from "../../assets/skillsLogos/ExpressJsLogo.svg";
 import MySqlLogo from "../../assets/skillsLogos/MySqlLogo.svg";
 import PhpMyAdminLogo from "../../assets/skillsLogos/PhpMyAdminLogo.svg";
+import BlenderLogo from "../../assets/skillsLogos/BlenderLogo.svg";
 import Reveal from "@/components/ui/Reveal";
 
 const skillGroups = [
@@ -54,6 +55,7 @@ const skillGroups = [
 			{ img: PhpMyAdminLogo, name: "phpMyAdmin" },
 			{ img: IllustratorLogo, name: "Illustrator" },
 			{ img: PhotoshopLogo, name: "Photoshop" },
+			{ img: BlenderLogo, name: "Blender" },
 		],
 	},
 ];
