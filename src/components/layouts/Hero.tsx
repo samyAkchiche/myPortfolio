@@ -1,4 +1,4 @@
-import profile from "../../assets/Profile.jpg";
+import profile from "../../assets/Profile.png";
 
 const stats = [
 	{ value: "4+", label: "years in front-end" },
